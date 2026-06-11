@@ -81,6 +81,37 @@
     <a href="#Apex-Bookshop-&-Stationers">🔺 Back to Top</a>
     <hr>
 
+    <h2 id="Place-an-Order">🛒 Quick Order Reservation</h2>
+    <p>Fill out this form to reserve your books before coming to the store.</p>
+
+    <fieldset>
+        <legend>Order Details</legend>
+        <label for="ref.No">Student Admission No:</label><br>
+        <input type="text" id="ref.No" name="ref.No" placeholder="e.g., ST-1234"><br><br>
+        <br>
+        <label for="bookTitle">Select Book to Reserve:</label><br>
+        <select id="bookTitle" name="bookTitle">
+            <option value="">--Select a Book--</option>
+            <option value="The Secret Island">The Secret Island (Rs. 850.00)</option>
+            <option value="Madol Doova">Madol Doova (Rs. 600.00)</option>
+            <option value="ICT Textbook">ICT Textbook (Rs. 450.00)</option>
+            <option value="Mathematics Textbook">Mathematics Textbook (Rs. 520.00)</option>
+        </select>
+        <br><br>
+        <label for="date">Preferred Collection Date:</label><br>
+        <input type="date" id="date" name="date">
+        <br><br>
+        <label for="note">Special Notes / Instructions:</label><br>
+        <textarea id="note" name="note" rows="4" cols="50" placeholder="Any special requirements...."></textarea>
+        <br><br>
+
+        <input type="submit" value="Submit Reservation">
+        <input type="reset" value="Reset Form">
+    </fieldset>
+<br>
+
+    <p>&copy; 2026 Apex School Bookshop Management System.</p>
+
 </body>
 
 </html>
